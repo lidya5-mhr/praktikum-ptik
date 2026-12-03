@@ -11,6 +11,19 @@ Kegiatan yang dilakukan:
 3. Membuat folder proyek praktikum-ptik dan mengaktifkannya dengan git init.
 4. Membuat file README.md berisi nama, NIM, kelas, dan deskripsi.
 
+Kendala:
+1. Salah mengetik perintah konfigurasi. Saya menulis git config --global
+   user.lidya dan memakai kata "conffig", sehingga muncul error "fatal: unable
+   to read config file". Solusinya: mengetik ulang dengan format yang benar,
+   yaitu user.name "Nama" dan user.email "email", lalu memeriksa dengan
+   git config --global --list.
+2. Folder Desktop tidak ditemukan dengan perintah cd ~/Desktop, karena Desktop
+   berada di dalam OneDrive. Solusinya: memeriksa dengan ls ~/OneDrive, lalu
+   memakai cd ~/OneDrive/Desktop.
+3. File README sempat bernama "README .md.txt" (ada spasi dan ekstensi .txt
+   tambahan). Solusinya: mengganti nama dengan perintah
+   mv "README .md.txt" README.md.
+
 Kesimpulan:
 Git adalah alat untuk mencatat perubahan file di komputer, sedangkan GitHub
 adalah layanan online untuk menyimpan repository.

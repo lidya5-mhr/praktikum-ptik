@@ -13,6 +13,20 @@ Kegiatan yang dilakukan:
 5. Membuat repository di GitHub dan menghubungkannya dengan git remote add origin.
 6. Mengunggah proyek ke GitHub dengan git push -u origin main.
 
+Kendala:
+1. Muncul warning "LF will be replaced by CRLF" saat git add program. Itu
+   hanya peringatan format akhir baris di Windows, bukan error, sehingga
+   commit tetap berhasil.
+2. Pendaftaran akun GitHub sempat gagal dengan pesan "Terlalu banyak
+   permintaan". Solusinya: menunggu beberapa saat lalu mencoba lagi.
+3. Nama repository di GitHub sempat salah ketik (pratikum-ptik). Solusinya:
+   mengganti nama lewat Settings > Repository name menjadi praktikum-ptik.
+4. Setelah laptop mati dan Git Bash dibuka ulang, terminal berada di folder
+   awal sehingga muncul "fatal: not a git repository". Solusinya: masuk
+   kembali ke folder proyek dengan cd sebelum menjalankan perintah git.
+5. Saat git push, proses menunggu autentikasi browser. Solusinya: menekan
+   Authorize pada halaman Git Credential Manager, lalu mengulang git push
+   sampai berhasil.
 
 Kesimpulan:
 Alur kerja Git adalah git status, git add, git commit, lalu git push
