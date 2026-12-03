@@ -1,0 +1,16 @@
+LAPORAN PERTEMUAN 1
+Nama  : Lidya Maharani
+NIM   : 2605112126
+Kelas : CE-1F
+
+Topik: Pengenalan Git dan instalasi
+
+Kegiatan yang dilakukan:
+1. Menginstal Git for Windows dan memeriksa versinya dengan git --version.
+2. Mengatur identitas pengguna dengan git config (user.name dan user.email).
+3. Membuat folder proyek praktikum-ptik dan mengaktifkannya dengan git init.
+4. Membuat file README.md berisi nama, NIM, kelas, dan deskripsi.
+
+Kesimpulan:
+Git adalah alat untuk mencatat perubahan file di komputer, sedangkan GitHub
+adalah layanan online untuk menyimpan repository.

@@ -1,0 +1,19 @@
+LAPORAN PERTEMUAN 2
+Nama  : Lidya Maharani
+NIM   : 2605112126
+Kelas : CE-1F
+
+Topik: Commit dan unggah ke GitHub
+
+Kegiatan yang dilakukan:
+1. Memeriksa status file dengan git status.
+2. Memasukkan file ke staging area dengan git add.
+3. Menyimpan perubahan dengan git commit -m "pesan".
+4. Melihat riwayat perubahan dengan git log --oneline.
+5. Membuat repository di GitHub dan menghubungkannya dengan git remote add origin.
+6. Mengunggah proyek ke GitHub dengan git push -u origin main.
+
+
+Kesimpulan:
+Alur kerja Git adalah git status, git add, git commit, lalu git push
+untuk mengirim hasilnya ke GitHub.
