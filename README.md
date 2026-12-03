@@ -1,11 +1,28 @@
-# \# Pratikum PTIK
+\# Praktikum PTIK
 
-Nama	: Lidya Maharani
-Nim	: 2605112126
-Kelas	: CE-1F
+
+
+\- \*\*Nama\*\*: Lidya Maharani
+
+\- \*\*NIM\*\*: 2605112126
+
+\- \*\*Kelas\*\*: CE-1F
 
 
 
 \## Deskripsi
-repository Latihan Git dan GitHub untuk mata kuliah PTIK.
+
+
+
+Repository latihan Git dan GitHub untuk mata kuliah PTIK.
+
+
+
+\## Riwayat Praktikum
+
+
+
+\- Pertemuan ini: belajar dasar Git
+
+\- Target: memahami add, commit, log, dan push
 
